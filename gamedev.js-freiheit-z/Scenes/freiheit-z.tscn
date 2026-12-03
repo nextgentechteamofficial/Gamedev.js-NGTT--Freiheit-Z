@@ -51,23 +51,18 @@ one_shot = true
 
 [node name="treiheit_axe" type="Node2D" parent="." unique_id=1606574670]
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=276873657]
-offset_left = -109.333336
-offset_top = -114.0
-offset_right = -69.333336
-offset_bottom = -74.0
-text = "FUEL"
-
-[node name="FuelBar" parent="." unique_id=1093010173 instance=ExtResource("3_7r1gu")]
-offset_left = -110.0
-offset_top = -93.333336
-offset_right = 130.0
-offset_bottom = -73.333336
+[node name="HealthBar" parent="." unique_id=1093010173 instance=ExtResource("3_7r1gu")]
+offset_left = -370.0
+offset_top = 32.0
+offset_right = -130.0
+offset_bottom = 55.0
+rotation = -1.5707964
 theme_override_styles/background = SubResource("StyleBoxEmpty_18rav")
 theme_override_styles/fill = SubResource("StyleBoxFlat_xlumn")
 show_percentage = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2134136344]
+visible = false
 
 [node name="XP_Bar" parent="CanvasLayer" unique_id=1292154056 instance=ExtResource("4_18rav")]
 offset_left = 9.000002
@@ -84,5 +79,15 @@ offset_bottom = 49.0
 scale = Vector2(1.410147, 1.410147)
 text = "XP POINTS (2000 TO LVL UP) : 6700 TO WIN"
 fit_content = true
+
+[node name="FuelBar" parent="." unique_id=2130525055 instance=ExtResource("3_7r1gu")]
+offset_left = -330.0
+offset_top = 32.0
+offset_right = -90.0
+offset_bottom = 55.0
+rotation = -1.5707964
+theme_override_styles/background = SubResource("StyleBoxEmpty_18rav")
+theme_override_styles/fill = SubResource("StyleBoxFlat_xlumn")
+show_percentage = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
