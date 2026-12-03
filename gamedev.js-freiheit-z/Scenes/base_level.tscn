@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dm6ttwva5pv5g"]
+
+[ext_resource type="Texture2D" uid="uid://b6xrvccreqp3k" path="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/art/backgrounds/bar-background.png" id="1_5gpc1"]
+[ext_resource type="PackedScene" uid="uid://nrc57ehe7ch1" path="res://Scenes/freiheit-z.tscn" id="2_5s04l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5s04l"]
+size = Vector2(605, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_577fb"]
+size = Vector2(610, 20)
+
+[node name="BaseLevel" type="Node2D" unique_id=1419439066]
+
+[node name="BackGrounds" type="Node2D" parent="." unique_id=399637898]
+
+[node name="Sprite2D" type="Sprite2D" parent="BackGrounds" unique_id=2045466253]
+position = Vector2(306, 0)
+texture = ExtResource("1_5gpc1")
+
+[node name="World Coliders" type="Node2D" parent="." unique_id=1359477299]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="World Coliders" unique_id=1975896805]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Coliders/StaticBody2D" unique_id=795667270]
+position = Vector2(306.5, -16)
+shape = SubResource("RectangleShape2D_5s04l")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="World Coliders" unique_id=1579364844]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Coliders/StaticBody2D2" unique_id=81150764]
+position = Vector2(307, 37)
+shape = SubResource("RectangleShape2D_577fb")
+
+[node name="Freiheit-Z" parent="." unique_id=800076182 instance=ExtResource("2_5s04l")]
+position = Vector2(85, -7)
+scale = Vector2(0.50000054, 0.50000054)
+
+[node name="CollisionShape2D" parent="Freiheit-Z" index="1" unique_id=1320281910]
+position = Vector2(1.9999981, 53.999947)
+scale = Vector2(2.7599957, 0.28000093)
+
+[editable path="Freiheit-Z"]

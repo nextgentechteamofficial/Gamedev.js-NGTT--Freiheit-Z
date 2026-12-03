@@ -69,18 +69,19 @@ func lvl_up() -> void:
 		current_lvl += 1
 		unlock_weapon_for_level(current_lvl)
 func grenade_shot() -> void:
-	var mouse_pos = get_local_mouse_position()
-	ray_cast_2d.target_position = mouse_pos
-	if (is_throwing_grenade()):
-		var grenade := GRENADE.instantiate()
-		if fuel < grenade.attack_cost:
-			grenade.free()
-			return
-		fuel -= grenade.attack_cost
-		var direction = (get_global_mouse_position() - global_position).normalized()
-		grenade.position = global_position
-		grenade.global_rotation = direction.angle()
-		get_parent().add_child(grenade)
+	#var mouse_pos = get_local_mouse_position()
+	#ray_cast_2d.target_position = mouse_pos
+	#if (is_throwing_grenade()):
+	#	var grenade := GRENADE.instantiate()
+	#	if fuel < grenade.attack_cost:
+	#		grenade.free()
+	#		return
+	#	fuel -= grenade.attack_cost
+	#	var direction = (get_global_mouse_position() - global_position).normalized()
+	#	grenade.position = global_position
+	#	grenade.global_rotation = direction.angle()
+	#	get_parent().add_child(grenade)
+	pass
 func aiming(delta: float) -> void:
 	var mouse_pos = get_local_mouse_position()
 	ray_cast_2d.target_position = mouse_pos

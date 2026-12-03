@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6x3p6sf8mddx"
+path="res://.godot/imported/stage-02.mp3-a2ad51be775b36582b1bf4eca8af6bbb.mp3str"
+
+[deps]
+
+source_file="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/music/stage-02.mp3"
+dest_files=["res://.godot/imported/stage-02.mp3-a2ad51be775b36582b1bf4eca8af6bbb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

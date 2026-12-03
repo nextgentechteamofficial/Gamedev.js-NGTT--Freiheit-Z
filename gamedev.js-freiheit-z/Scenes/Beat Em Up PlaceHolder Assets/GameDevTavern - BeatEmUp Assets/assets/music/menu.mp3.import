@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c7bitk4xx6c1m"
+path="res://.godot/imported/menu.mp3-274d69a4a9a6ad0790109f5f779d935b.mp3str"
+
+[deps]
+
+source_file="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/music/menu.mp3"
+dest_files=["res://.godot/imported/menu.mp3-274d69a4a9a6ad0790109f5f779d935b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
