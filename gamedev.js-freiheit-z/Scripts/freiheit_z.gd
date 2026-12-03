@@ -8,8 +8,11 @@ extends CharacterBody2D
 const PROJECTILE = preload("uid://dbnijstff0fso")
 const GRENADE = preload("uid://bmun4t8ibvmye")
 const AXE = preload("uid://csb56d5flb8vd")
-@onready var fuel_bar: ProgressBar = $FuelBar
+
 @onready var xp_bar: ProgressBar = $CanvasLayer/XP_Bar
+@onready var health_bar: ProgressBar = $HealthBar
+@onready var fuel_bar: ProgressBar = $FuelBar
+
 
 var has_won := false
 @export var fuel = 100.0
@@ -19,6 +22,7 @@ var has_won := false
 @onready var timer: Timer = $Timer
 @export var lvl_max := 3
 @export var xp_needed := 2000
+@export var	health := 100
 @onready var treiheit_axe: Node2D = $treiheit_axe
 var current_lvl := 1
 var current_xp := 0
@@ -32,7 +36,7 @@ func check_if_won():
 		has_won = true
 	
 	if has_won == true:
-		queue_free()
+		print("You Win!")
 func unlock_weapon_for_level(lvl: int) -> void:
 	match lvl:
 		1: weapon_state = weaponState.ONE
@@ -96,6 +100,7 @@ func _ready() -> void:
 	treiheit_axe = AXE.instantiate()
 	add_child(treiheit_axe)
 	fuel_bar.init_health(fuel)
+	health_bar.init_health(health)
 	xp_bar.init_health(current_xp, xp_needed)
 	
 
@@ -156,15 +161,15 @@ func _physics_process(delta: float) -> void:
 		velocity.y = move_toward(velocity.y, 0, speed)
 	handle_current_weapons()
 	fuel_system()
-	fuel_death()
+	dying_function()
 	move_and_slide()
 
 func fuel_system() -> void:
 	if timer.is_stopped():
 		timer.start()
 		
-func fuel_death() -> void:
-	if (fuel < 0):
+func dying_function() -> void:
+	if (health < 0):
 		queue_free()
 
 func _on_timer_timeout() -> void:
