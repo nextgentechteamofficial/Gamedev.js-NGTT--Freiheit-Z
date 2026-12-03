@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cnp57ic4ojftk"
+path="res://.godot/imported/miss.wav-3a3dfacb5606ea544e7784f880749dfe.sample"
+
+[deps]
+
+source_file="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/sfx/miss.wav"
+dest_files=["res://.godot/imported/miss.wav-3a3dfacb5606ea544e7784f880749dfe.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

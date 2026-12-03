@@ -17,8 +17,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_savud"]
-radius = 16.0
-height = 126.0
+radius = 9.420296
+height = 56.521774
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_18rav"]
 
@@ -42,9 +42,6 @@ autoplay = "default"
 shape = SubResource("CapsuleShape2D_savud")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1051708707]
-
-[node name="RayCast2D" type="RayCast2D" parent="." unique_id=254897948]
-collide_with_areas = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1976721326]
 one_shot = true
