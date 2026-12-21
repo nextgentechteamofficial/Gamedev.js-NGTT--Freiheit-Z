@@ -69,6 +69,8 @@ _data = {
 
 [node name="Freiheit" unique_id=2033547340 instance=ExtResource("1_houq6")]
 script = ExtResource("2_fda0n")
+dash_speed = 200
+dash_length = 1.0
 
 [node name="Shadow Sprite" parent="." index="0" unique_id=1997558247]
 texture = ExtResource("2_jcyf6")
@@ -88,3 +90,6 @@ vframes = 10
 
 [node name="AnimationPlayer" parent="." index="3" unique_id=1507250799]
 libraries/ = SubResource("AnimationLibrary_xgraf")
+
+[node name="DashTimer" type="Timer" parent="." index="4" unique_id=16600032]
+one_shot = true

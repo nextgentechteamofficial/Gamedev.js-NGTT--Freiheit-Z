@@ -32,6 +32,8 @@ shape = SubResource("RectangleShape2D_33c3y")
 [node name="Freiheit" parent="." index="2" unique_id=2033547340 instance=ExtResource("3_33c3y")]
 position = Vector2(65, 43)
 collision_layer = 2
+dash_speed = 300
+dash_length = 0.2
 speed = 200
 
 [node name="Camera2D" type="Camera2D" parent="Freiheit" index="4" unique_id=1830492495]

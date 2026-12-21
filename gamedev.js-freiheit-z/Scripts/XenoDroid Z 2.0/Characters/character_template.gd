@@ -9,17 +9,19 @@ extends CharacterBody2D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var character_sprite: Sprite2D = $CharacterSprite
 
-enum STATE {Idle, Walk}
+enum STATE {Idle, Walk, Dash}
 var state := STATE.Idle
 
 
 func _physics_process(delta: float) -> void:
-	velocity = get_direction() * speed
+	handle_movement()
 	handle_state()
 	handle_animations()
 	move_and_slide()
 	flip_sprites()
-	
+
+func handle_movement():
+	velocity = get_direction() * get_speed()
 func handle_state():
 	if velocity.length() > 0.0:
 		state = STATE.Walk
@@ -27,7 +29,8 @@ func handle_state():
 		state = STATE.Idle	
 func get_direction() -> Vector2:
 	return Vector2.ZERO
-
+func get_speed() -> int:
+	return speed
 func handle_animations():
 	match state:
 		STATE.Idle:
