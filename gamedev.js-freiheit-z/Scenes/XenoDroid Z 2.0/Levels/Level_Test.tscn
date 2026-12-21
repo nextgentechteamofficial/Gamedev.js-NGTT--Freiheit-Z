@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cqym25ejiq08b"]
+
+[ext_resource type="PackedScene" uid="uid://byyb31j2yh47o" path="res://Scenes/XenoDroid Z 2.0/Levels/Level_Base.tscn" id="1_6m3yc"]
+[ext_resource type="Texture2D" uid="uid://bvbaiyqfyaeqr" path="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/art/backgrounds/street-background.png" id="2_lbrfe"]
+[ext_resource type="PackedScene" uid="uid://2xmrcrbw0mcb" path="res://Scenes/XenoDroid Z 2.0/Characters/Character_Freiheit.tscn" id="3_33c3y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lbrfe"]
+size = Vector2(401, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_33c3y"]
+size = Vector2(400, 20)
+
+[node name="LevelBase" unique_id=2061740566 instance=ExtResource("1_6m3yc")]
+
+[node name="Sprite2D" parent="Backgrounds" parent_id_path=PackedInt32Array(795634499) index="0" unique_id=60247658]
+texture = ExtResource("2_lbrfe")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="World Colliders" parent_id_path=PackedInt32Array(728571054) index="0" unique_id=729469879]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Colliders/StaticBody2D" index="0" unique_id=564103709]
+position = Vector2(199.5, 14.5)
+shape = SubResource("RectangleShape2D_lbrfe")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="World Colliders" parent_id_path=PackedInt32Array(728571054) index="1" unique_id=1055959178]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Colliders/StaticBody2D2" index="0" unique_id=1999709657]
+position = Vector2(201, 57)
+shape = SubResource("RectangleShape2D_33c3y")
+
+[node name="Freiheit" parent="." index="2" unique_id=2033547340 instance=ExtResource("3_33c3y")]
+position = Vector2(65, 43)
+collision_layer = 2
+speed = 200
+
+[node name="Camera2D" type="Camera2D" parent="Freiheit" index="4" unique_id=1830492495]
+zoom = Vector2(2.5, 2.5)

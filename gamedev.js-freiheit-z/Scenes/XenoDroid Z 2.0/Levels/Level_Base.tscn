@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://byyb31j2yh47o"]
+
+[node name="LevelBase" type="Node2D" unique_id=2061740566]
+
+[node name="Backgrounds" type="Node2D" parent="." unique_id=795634499]
+
+[node name="Sprite2D" type="Sprite2D" parent="Backgrounds" unique_id=60247658]
+centered = false
+
+[node name="World Colliders" type="Node2D" parent="." unique_id=728571054]

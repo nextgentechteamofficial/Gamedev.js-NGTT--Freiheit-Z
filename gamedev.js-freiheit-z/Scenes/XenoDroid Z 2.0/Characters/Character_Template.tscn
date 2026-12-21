@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ph4myptkb3pu"]
+
+[ext_resource type="Script" uid="uid://dtcuhkvkuf0ol" path="res://Scripts/XenoDroid Z 2.0/Characters/character_template.gd" id="1_2bcka"]
+
+[node name="CharacterTemplate" type="CharacterBody2D" unique_id=2033547340]
+script = ExtResource("1_2bcka")
+
+[node name="Shadow Sprite" type="Sprite2D" parent="." unique_id=1997558247]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1866220885]
+
+[node name="CharacterSprite" type="Sprite2D" parent="." unique_id=1331421965]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1507250799]
