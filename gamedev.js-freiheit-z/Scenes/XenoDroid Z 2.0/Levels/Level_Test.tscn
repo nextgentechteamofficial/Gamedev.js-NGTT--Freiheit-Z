@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://cqym25ejiq08b"]
 
 [ext_resource type="PackedScene" uid="uid://byyb31j2yh47o" path="res://Scenes/XenoDroid Z 2.0/Levels/Level_Base.tscn" id="1_6m3yc"]
-[ext_resource type="Texture2D" uid="uid://bvbaiyqfyaeqr" path="res://Scenes/Beat Em Up PlaceHolder Assets/GameDevTavern - BeatEmUp Assets/assets/art/backgrounds/street-background.png" id="2_lbrfe"]
+[ext_resource type="Texture2D" uid="uid://t5tut8bp0osc" path="res://Scenes/TMNT Assets/Characters/Tmnt Backgrounds/Teenage Mutant Ninja Turtles - Shredder's Revenge/Episode 02 - Big Apple, 3 PM/Level02_Ground01.png" id="2_6m3yc"]
 [ext_resource type="PackedScene" uid="uid://2xmrcrbw0mcb" path="res://Scenes/XenoDroid Z 2.0/Characters/Character_Freiheit.tscn" id="3_33c3y"]
+[ext_resource type="Script" uid="uid://1c0qjib1ls2d" path="res://Scenes/XenoDroid Z 2.0/Levels/character_body_2d.gd" id="4_lbrfe"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lbrfe"]
 size = Vector2(401, 31)
@@ -13,7 +14,7 @@ size = Vector2(400, 20)
 [node name="LevelBase" unique_id=2061740566 instance=ExtResource("1_6m3yc")]
 
 [node name="Sprite2D" parent="Backgrounds" parent_id_path=PackedInt32Array(795634499) index="0" unique_id=60247658]
-texture = ExtResource("2_lbrfe")
+texture = ExtResource("2_6m3yc")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="World Colliders" parent_id_path=PackedInt32Array(728571054) index="0" unique_id=729469879]
 collision_mask = 0
@@ -30,11 +31,18 @@ position = Vector2(201, 57)
 shape = SubResource("RectangleShape2D_33c3y")
 
 [node name="Freiheit" parent="." index="2" unique_id=2033547340 instance=ExtResource("3_33c3y")]
-position = Vector2(65, 43)
+position = Vector2(277, 629)
 collision_layer = 2
-dash_speed = 300
-dash_length = 0.2
 speed = 200
+health = null
+damage = null
+jump_velocity = -200
+z = null
 
 [node name="Camera2D" type="Camera2D" parent="Freiheit" index="4" unique_id=1830492495]
-zoom = Vector2(2.5, 2.5)
+offset = Vector2(0, -50)
+zoom = Vector2(1.5, 1.5)
+position_smoothing_enabled = true
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." index="3" unique_id=929181496]
+script = ExtResource("4_lbrfe")

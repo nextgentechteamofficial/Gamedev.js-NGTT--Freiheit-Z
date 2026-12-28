@@ -1,0 +1,17 @@
+Most of Michelangelo's changes when Dimension Shellshock released were subtle shading tweaks, this folder contains all the sprites that were changed (in all their un-paletted glory).
+
+Miscellaneous changes:
+
+AttackFinisher's first frame (_00) adjusted the shading on his shell to be consistent with the following frames.
+Backflip was shortened by three frames and ends earlier as a result.
+Dropinhole lost its eye shading in the last few frames.
+FlyingguillotineRecovery's fifth and sixth frames (_04/_05) had the bandanna ties adjusted. Also affected are Homerunswing, SommersaultLanding, SpecialdivekickRecovery, SpecialflyingkickLanding and SprintStop.
+GrabbedPizzamonster and SpecialdivekickStartup apparently got frame inconsistencies added (what should've been duplicate frames now have minor differences).
+Hitstun1 and Hitstun1Heavy's frames had the shading on the belt buckle adjusted (but oddly not for GrabbedPizzamonster).
+HitstunFrozen's palette was simplified to fit the alternate palettes better.
+HitstunStomach and HitstunStomachLight's tenth frame (_09) had the bandanna ties adjusted.
+Roundoff's fifth frame (_04) was repositioned.
+Shoulderbash's tenth and eleventh frames (_09/_10) were repositioned.
+Taunt went from two loops to three, first frame's shading was adjusted on his face.
+TubularspinThrowReady's first frame (_00) had the bandanna ties adjusted.
+TubularspinThrowStartup's eleventh frame (_10) had the head cleaned up a bit.

@@ -12,6 +12,7 @@ func _ready() -> void:
 func handle_movement():
 	super()
 	handle_dash()
+	handle_jump()
 	
 func get_direction() -> Vector2:
 	movement_direction = Input.get_vector("Move Left", "Move Right", "Move Up", "Move Down")
@@ -32,3 +33,9 @@ func handle_dash():
 		velocity += last_movement_direction * dash_speed
 	if Input.is_action_just_released("Dash"):
 		dash_timer.stop()
+
+func handle_jump():
+	if Input.is_action_just_pressed("Jump"):
+		velocity_z = jump_velocity
+		
+	
